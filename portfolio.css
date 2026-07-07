@@ -63,11 +63,11 @@ section{
 
     height: 300px;
     background-color: white;
-    background-image: url(./shiv.jpg);
+    /* background-image: url(./shiv.jpg); */
     animation-name: shiv;
     animation-duration: 7s;
     animation-iteration-count: infinite;
-    animation-timing-function: linear;
+    /* animation-timing-function: linear; */
     
     animation-fill-mode: forwards;
     transition-timing-function: linear;
@@ -109,7 +109,7 @@ section{
 .picture{
     width: 50%;
     height: inherit;
-    /* background-color: red; */
+    background-color: red;
     display: flex;
     align-items: center;
     justify-content: center;
