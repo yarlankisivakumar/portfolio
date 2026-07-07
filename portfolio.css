@@ -63,21 +63,21 @@ section{
 
     height: 300px;
     background-color: white;
-    /* background-image: url(./shiv.jpg); */
+    background-image: url(./shiv.jpg);
     animation-name: shiv;
     animation-duration: 7s;
     animation-iteration-count: infinite;
-    /* animation-timing-function: linear; */
+    animation-timing-function: linear;
     
     animation-fill-mode: forwards;
-    /* transition-timing-function: linear; */
+    transition-timing-function: linear;
     transition-duration: 2.5s;
     animation-delay: 2s;
     background-size:auto;
     border: solid;
     border-radius: 100%;
-    /* background-repeat: no-repeat; */
-    /* background-size: cover; */
+    background-repeat: no-repeat;
+    background-size: cover;
     padding-right: 300px;
     padding-top: 100px;
 }
